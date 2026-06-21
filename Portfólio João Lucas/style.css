@@ -1,0 +1,362 @@
+/* Importa a fonte Poppins do Google Fonts (estilo mais moderno e limpo para o site) */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;900&display=swap');
+
+
+/* Reset básico: remove margens e paddings padrão e evita bugs de dimensionamento */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+body{
+
+    /* Define a fonte principal do site */
+    font-family:'Poppins',sans-serif;
+
+    /* Cor de fundo geral (amarelo forte) */
+    background:#ffd21f;
+
+    /* Cor padrão do texto */
+    color:#111;
+
+}
+
+
+
+/* CABEÇALHO - área principal de apresentação */
+
+header{
+
+    /* Altura grande para impacto visual inicial */
+    height:75vh;
+
+    /* Centraliza tudo dentro do header */
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    padding:30px;
+
+
+    /* Fundo com imagem + camada escura por cima para dar contraste */
+    background:
+
+    linear-gradient(#0008,#0008),
+
+    url("https://img.odcdn.com.br/wp-content/uploads/2020/04/20200407085714.jpg");
+
+
+    /* Faz a imagem cobrir toda a área sem distorcer */
+    background-size:cover;
+
+    /* Centraliza a imagem */
+    background-position:center;
+
+
+    /* Texto branco para contrastar com o fundo escuro */
+    color:white;
+
+}
+
+
+
+/* Título principal do site */
+header h1{
+
+    font-size:3rem;
+
+    /* Destaque amarelo no nome */
+    color:#ffd21f;
+
+    /* Sombra para dar efeito mais “forte” */
+    text-shadow:4px 4px #111;
+
+}
+
+
+
+/* Subtítulo do header */
+header h2{
+
+    color:#ffd21f;
+
+    font-size:1.8rem;
+
+}
+
+
+
+/* MENU de navegação */
+
+nav{
+
+    background:#111;
+
+    padding:20px;
+
+    /* Faz o menu “grudar” no topo quando rolar a página */
+    position:sticky;
+
+    top:0;
+
+    /* Garante que o menu fique acima de outros elementos */
+    z-index:10;
+
+}
+
+
+
+/* Lista do menu */
+nav ul{
+
+    display:flex;
+
+    /* Centraliza os itens do menu */
+    justify-content:center;
+
+    /* Espaço entre os links */
+    gap:30px;
+
+    list-style:none;
+
+}
+
+
+
+/* Links do menu */
+nav a{
+
+    color:#ffd21f;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+}
+
+
+
+
+
+main{
+
+    width:85%;
+
+    /* Centraliza o conteúdo na página */
+    margin:auto;
+
+}
+
+
+
+
+
+/* Espaçamento entre seções */
+section{
+
+    margin:70px 0;
+
+}
+
+
+
+
+
+/* Títulos das seções */
+h3{
+
+    background:#111;
+
+    color:#ffd21f;
+
+    display:inline-block;
+
+    padding:10px 25px;
+
+    border-radius:20px;
+
+    margin-bottom:25px;
+
+}
+
+
+
+
+
+/* CARTÕES (blocos de conteúdo) */
+
+.card{
+
+    background:#fff3a3;
+
+    border:3px solid #111;
+
+    border-radius:25px;
+
+    padding:25px;
+
+    /* Sombra simulando efeito 3D simples */
+    box-shadow:8px 8px #111;
+
+}
+
+
+
+
+/* Seção "sobre mim" com layout lado a lado */
+.sobre{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:25px;
+
+}
+
+
+
+/* Imagem da seção sobre */
+.sobre img{
+
+    width:220px;
+    height:220px;
+
+    /* Mantém proporção sem distorcer a imagem */
+    object-fit:cover;
+
+}
+
+
+
+
+
+/* GRID usado nos hobbies, livros e imagens */
+.grid{
+
+    display:grid;
+
+    /* Cria colunas automáticas responsivas */
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+
+    gap:25px;
+
+}
+
+
+
+
+
+/* Cartões dentro da grid ficam com altura mínima */
+.grid .card{
+
+    min-height:350px;
+
+}
+
+
+
+
+
+/* PADRÃO GLOBAL PARA TODAS AS IMAGENS */
+
+img{
+
+    width:100%;
+    height:220px;
+
+    object-fit:cover;
+
+    border-radius:20px;
+
+    border:4px solid #111;
+
+    display:block;
+
+}
+
+
+
+
+
+/* Destaque de texto marcado */
+mark{
+
+    background:#fff3a3;
+
+    color:#070706;
+
+    padding:5px;
+
+}
+
+
+
+
+
+/* Espaçamento dos itens de lista */
+li{
+
+    margin:12px;
+
+}
+
+
+
+
+
+footer{
+
+    background:#111;
+
+    color:#ffd21f;
+
+    padding:25px;
+
+    text-align:center;
+
+}
+
+
+
+
+
+
+/* RESPONSIVIDADE - adapta o site para telas menores */
+@media(max-width:700px){
+
+
+    /* Empilha a seção "sobre" no celular */
+    .sobre{
+
+        flex-direction:column;
+
+    }
+
+
+
+    /* Reduz tamanho do título principal */
+    header h1{
+
+        font-size:2rem;
+
+    }
+
+
+
+    /* Menu vira coluna no celular */
+    nav ul{
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+
+}
